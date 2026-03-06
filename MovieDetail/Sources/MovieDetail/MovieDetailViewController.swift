@@ -6,28 +6,30 @@
 //
 
 import UIKit
+import CoreUtilities
+import CustomUI
 
-class MovieDetailViewController: UIViewController, CoordinatorBoard {
+public class MovieDetailViewController: UIViewController, CoordinatorBoard {
     //MARK: IBOutlets
-    @IBOutlet weak var posterImageView: UIImageView!
-    @IBOutlet weak var titleLabel: UILabel!
-    @IBOutlet weak var genresLabel: UILabel!
-    @IBOutlet weak var languagesLabel: UILabel!
-    @IBOutlet weak var storyTextView: UITextView!
-    @IBOutlet weak var censorRatingLabel: UILabel!
-    @IBOutlet weak var durationLabel: UILabel!
-    @IBOutlet weak var releaseDateLabel: UILabel!
-    @IBOutlet weak var castImage1: UIImageView!
-    @IBOutlet weak var castImage2: UIImageView!
-    @IBOutlet weak var castImage3: UIImageView!
-    @IBOutlet weak var castImage4: UIImageView!
-    @IBOutlet weak var bookButton: CustomButton!
+    @IBOutlet public weak var posterImageView: UIImageView!
+    @IBOutlet public weak var titleLabel: UILabel!
+    @IBOutlet public weak var genresLabel: UILabel!
+    @IBOutlet public weak var languagesLabel: UILabel!
+    @IBOutlet public weak var storyTextView: UITextView!
+    @IBOutlet public weak var censorRatingLabel: UILabel!
+    @IBOutlet public weak var durationLabel: UILabel!
+    @IBOutlet public weak var releaseDateLabel: UILabel!
+    @IBOutlet public weak var castImage1: UIImageView!
+    @IBOutlet public weak var castImage2: UIImageView!
+    @IBOutlet public weak var castImage3: UIImageView!
+    @IBOutlet public weak var castImage4: UIImageView!
+    @IBOutlet public weak var bookButton: CustomButton!
     
     //MARK: Variables
     var viewModel: MovieDetailViewModel!
     
     
-    override func viewDidLoad() {
+    public override func viewDidLoad() {
         super.viewDidLoad()
         
         bindViewModel()
