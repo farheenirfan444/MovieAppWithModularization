@@ -1,0 +1,767 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F8ADEF0F2F4840F6005338A8 /* User+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8ADEF0E2F4840F6005338A8 /* User+CoreDataProperties.swift */; };
+		F8ADEF102F4840F6005338A8 /* User+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8ADEF0D2F4840F6005338A8 /* User+CoreDataClass.swift */; };
+		F8ADEF7A2F4D9B0B005338A8 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = F8ADEF792F4D9B0B005338A8 /* Alamofire */; };
+		F8BF3D152F59C9BD00CDEFC8 /* KeychainAccess in Frameworks */ = {isa = PBXBuildFile; productRef = F8BF3D142F59C9BD00CDEFC8 /* KeychainAccess */; };
+		F8C8911E2F5AAAF300B25B18 /* Poppins-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890DF2F5AAAF300B25B18 /* Poppins-BoldItalic.ttf */; };
+		F8C8911F2F5AAAF300B25B18 /* Poppins-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890EB2F5AAAF300B25B18 /* Poppins-SemiBoldItalic.ttf */; };
+		F8C891202F5AAAF300B25B18 /* Poppins-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890ED2F5AAAF300B25B18 /* Poppins-ThinItalic.ttf */; };
+		F8C891212F5AAAF300B25B18 /* CustomButton.xib in Resources */ = {isa = PBXBuildFile; fileRef = F8C890D42F5AAAF300B25B18 /* CustomButton.xib */; };
+		F8C891222F5AAAF300B25B18 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = F8C891142F5AAAF300B25B18 /* Info.plist */; };
+		F8C891232F5AAAF300B25B18 /* Poppins-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E12F5AAAF300B25B18 /* Poppins-ExtraBoldItalic.ttf */; };
+		F8C891242F5AAAF300B25B18 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F8C891182F5AAAF300B25B18 /* Main.storyboard */; };
+		F8C891252F5AAAF300B25B18 /* Poppins-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E52F5AAAF300B25B18 /* Poppins-Light.ttf */; };
+		F8C891262F5AAAF300B25B18 /* Poppins-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890EC2F5AAAF300B25B18 /* Poppins-Thin.ttf */; };
+		F8C891272F5AAAF300B25B18 /* Poppins-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E82F5AAAF300B25B18 /* Poppins-MediumItalic.ttf */; };
+		F8C891282F5AAAF300B25B18 /* Poppins-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E22F5AAAF300B25B18 /* Poppins-ExtraLight.ttf */; };
+		F8C891292F5AAAF300B25B18 /* Poppins-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E42F5AAAF300B25B18 /* Poppins-Italic.ttf */; };
+		F8C8912A2F5AAAF300B25B18 /* Poppins-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E32F5AAAF300B25B18 /* Poppins-ExtraLightItalic.ttf */; };
+		F8C8912B2F5AAAF300B25B18 /* PopUpView.xib in Resources */ = {isa = PBXBuildFile; fileRef = F8C890D82F5AAAF300B25B18 /* PopUpView.xib */; };
+		F8C8912C2F5AAAF300B25B18 /* Poppins-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E62F5AAAF300B25B18 /* Poppins-LightItalic.ttf */; };
+		F8C8912D2F5AAAF300B25B18 /* Poppins-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E02F5AAAF300B25B18 /* Poppins-ExtraBold.ttf */; };
+		F8C8912E2F5AAAF300B25B18 /* Poppins-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890DD2F5AAAF300B25B18 /* Poppins-BlackItalic.ttf */; };
+		F8C8912F2F5AAAF300B25B18 /* Poppins-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890DC2F5AAAF300B25B18 /* Poppins-Black.ttf */; };
+		F8C891302F5AAAF300B25B18 /* Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890DE2F5AAAF300B25B18 /* Poppins-Bold.ttf */; };
+		F8C891312F5AAAF300B25B18 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F8C891132F5AAAF300B25B18 /* Assets.xcassets */; };
+		F8C891322F5AAAF300B25B18 /* Poppins-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E72F5AAAF300B25B18 /* Poppins-Medium.ttf */; };
+		F8C891332F5AAAF300B25B18 /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890EA2F5AAAF300B25B18 /* Poppins-SemiBold.ttf */; };
+		F8C891342F5AAAF300B25B18 /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8C890E92F5AAAF300B25B18 /* Poppins-Regular.ttf */; };
+		F8C891352F5AAAF300B25B18 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F8C891162F5AAAF300B25B18 /* LaunchScreen.storyboard */; };
+		F8C891362F5AAAF300B25B18 /* SignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891052F5AAAF300B25B18 /* SignUpViewController.swift */; };
+		F8C891372F5AAAF300B25B18 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C8911B2F5AAAF300B25B18 /* ViewController.swift */; };
+		F8C891392F5AAAF300B25B18 /* SignInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891032F5AAAF300B25B18 /* SignInViewController.swift */; };
+		F8C8913A2F5AAAF300B25B18 /* OnBoardingScreen2ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891002F5AAAF300B25B18 /* OnBoardingScreen2ViewController.swift */; };
+		F8C8913B2F5AAAF300B25B18 /* MovieViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891092F5AAAF300B25B18 /* MovieViewModel.swift */; };
+		F8C8913C2F5AAAF300B25B18 /* PopUpViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890D92F5AAAF300B25B18 /* PopUpViewModel.swift */; };
+		F8C8913E2F5AAAF300B25B18 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891122F5AAAF300B25B18 /* AppDelegate.swift */; };
+		F8C8913F2F5AAAF300B25B18 /* CoordinatorBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890D02F5AAAF300B25B18 /* CoordinatorBoard.swift */; };
+		F8C891402F5AAAF300B25B18 /* LoggedInUserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890F82F5AAAF300B25B18 /* LoggedInUserModel.swift */; };
+		F8C891412F5AAAF300B25B18 /* MovieCellCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890CC2F5AAAF300B25B18 /* MovieCellCollectionViewCell.swift */; };
+		F8C891432F5AAAF300B25B18 /* Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890FC2F5AAAF300B25B18 /* Result.swift */; };
+		F8C891442F5AAAF300B25B18 /* OnBoardingSplashScreen1ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891012F5AAAF300B25B18 /* OnBoardingSplashScreen1ViewController.swift */; };
+		F8C891462F5AAAF300B25B18 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891192F5AAAF300B25B18 /* SceneDelegate.swift */; };
+		F8C891472F5AAAF300B25B18 /* CustomButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890D32F5AAAF300B25B18 /* CustomButton.swift */; };
+		F8C891482F5AAAF300B25B18 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891062F5AAAF300B25B18 /* SplashViewController.swift */; };
+		F8C891492F5AAAF300B25B18 /* MovieDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891082F5AAAF300B25B18 /* MovieDetailViewModel.swift */; };
+		F8C8914A2F5AAAF300B25B18 /* CustomButtonViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890D52F5AAAF300B25B18 /* CustomButtonViewModel.swift */; };
+		F8C8914B2F5AAAF300B25B18 /* UserCoreData.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = F8C8911A2F5AAAF300B25B18 /* UserCoreData.xcdatamodeld */; };
+		F8C8914C2F5AAAF300B25B18 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890FE2F5AAAF300B25B18 /* HomeViewController.swift */; };
+		F8C8914E2F5AAAF300B25B18 /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890CF2F5AAAF300B25B18 /* Coordinator.swift */; };
+		F8C8914F2F5AAAF300B25B18 /* OnBoardingScreen1ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C8910A2F5AAAF300B25B18 /* OnBoardingScreen1ViewModel.swift */; };
+		F8C891502F5AAAF300B25B18 /* MovieModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890FA2F5AAAF300B25B18 /* MovieModel.swift */; };
+		F8C891512F5AAAF300B25B18 /* SignUpSuccessfulViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C8910E2F5AAAF300B25B18 /* SignUpSuccessfulViewModel.swift */; };
+		F8C891522F5AAAF300B25B18 /* OnBoardingScreen2ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C8910B2F5AAAF300B25B18 /* OnBoardingScreen2ViewModel.swift */; };
+		F8C891532F5AAAF300B25B18 /* SignInViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C8910D2F5AAAF300B25B18 /* SignInViewModel.swift */; };
+		F8C891542F5AAAF300B25B18 /* MovieSearchModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890FB2F5AAAF300B25B18 /* MovieSearchModel.swift */; };
+		F8C891552F5AAAF300B25B18 /* MovieDetailModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890F92F5AAAF300B25B18 /* MovieDetailModel.swift */; };
+		F8C891582F5AAAF300B25B18 /* SignUpViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C8910F2F5AAAF300B25B18 /* SignUpViewModel.swift */; };
+		F8C891592F5AAAF300B25B18 /* MainCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890D12F5AAAF300B25B18 /* MainCoordinator.swift */; };
+		F8C8915A2F5AAAF300B25B18 /* UserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891102F5AAAF300B25B18 /* UserViewModel.swift */; };
+		F8C8915B2F5AAAF300B25B18 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C8910C2F5AAAF300B25B18 /* SearchViewModel.swift */; };
+		F8C8915C2F5AAAF300B25B18 /* MovieDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890FF2F5AAAF300B25B18 /* MovieDetailViewController.swift */; };
+		F8C8915D2F5AAAF300B25B18 /* PopUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890D72F5AAAF300B25B18 /* PopUpView.swift */; };
+		F8C8915E2F5AAAF300B25B18 /* SignUpSuccessfulViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891042F5AAAF300B25B18 /* SignUpSuccessfulViewController.swift */; };
+		F8C8915F2F5AAAF300B25B18 /* SearchMovieViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C891022F5AAAF300B25B18 /* SearchMovieViewController.swift */; };
+		F8C891612F5AAAF300B25B18 /* MovieHomeScreenCellCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C890CD2F5AAAF300B25B18 /* MovieHomeScreenCellCollectionViewCell.swift */; };
+		F8C891672F5AB46000B25B18 /* CoreUtilities in Frameworks */ = {isa = PBXBuildFile; productRef = F8C891662F5AB46000B25B18 /* CoreUtilities */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F8ADEFEE2F4DA0E8005338A8 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F8ADEC692F409066005338A8 /* SampleMovieAppModularization.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SampleMovieAppModularization.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F8ADEF0D2F4840F6005338A8 /* User+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User+CoreDataClass.swift"; sourceTree = "<group>"; };
+		F8ADEF0E2F4840F6005338A8 /* User+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		F8C890CC2F5AAAF300B25B18 /* MovieCellCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieCellCollectionViewCell.swift; sourceTree = "<group>"; };
+		F8C890CD2F5AAAF300B25B18 /* MovieHomeScreenCellCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieHomeScreenCellCollectionViewCell.swift; sourceTree = "<group>"; };
+		F8C890CF2F5AAAF300B25B18 /* Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinator.swift; sourceTree = "<group>"; };
+		F8C890D02F5AAAF300B25B18 /* CoordinatorBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatorBoard.swift; sourceTree = "<group>"; };
+		F8C890D12F5AAAF300B25B18 /* MainCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainCoordinator.swift; sourceTree = "<group>"; };
+		F8C890D32F5AAAF300B25B18 /* CustomButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomButton.swift; sourceTree = "<group>"; };
+		F8C890D42F5AAAF300B25B18 /* CustomButton.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CustomButton.xib; sourceTree = "<group>"; };
+		F8C890D52F5AAAF300B25B18 /* CustomButtonViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomButtonViewModel.swift; sourceTree = "<group>"; };
+		F8C890D72F5AAAF300B25B18 /* PopUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopUpView.swift; sourceTree = "<group>"; };
+		F8C890D82F5AAAF300B25B18 /* PopUpView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PopUpView.xib; sourceTree = "<group>"; };
+		F8C890D92F5AAAF300B25B18 /* PopUpViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopUpViewModel.swift; sourceTree = "<group>"; };
+		F8C890DC2F5AAAF300B25B18 /* Poppins-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Black.ttf"; sourceTree = "<group>"; };
+		F8C890DD2F5AAAF300B25B18 /* Poppins-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-BlackItalic.ttf"; sourceTree = "<group>"; };
+		F8C890DE2F5AAAF300B25B18 /* Poppins-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Bold.ttf"; sourceTree = "<group>"; };
+		F8C890DF2F5AAAF300B25B18 /* Poppins-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-BoldItalic.ttf"; sourceTree = "<group>"; };
+		F8C890E02F5AAAF300B25B18 /* Poppins-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ExtraBold.ttf"; sourceTree = "<group>"; };
+		F8C890E12F5AAAF300B25B18 /* Poppins-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		F8C890E22F5AAAF300B25B18 /* Poppins-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ExtraLight.ttf"; sourceTree = "<group>"; };
+		F8C890E32F5AAAF300B25B18 /* Poppins-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		F8C890E42F5AAAF300B25B18 /* Poppins-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Italic.ttf"; sourceTree = "<group>"; };
+		F8C890E52F5AAAF300B25B18 /* Poppins-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Light.ttf"; sourceTree = "<group>"; };
+		F8C890E62F5AAAF300B25B18 /* Poppins-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-LightItalic.ttf"; sourceTree = "<group>"; };
+		F8C890E72F5AAAF300B25B18 /* Poppins-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Medium.ttf"; sourceTree = "<group>"; };
+		F8C890E82F5AAAF300B25B18 /* Poppins-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-MediumItalic.ttf"; sourceTree = "<group>"; };
+		F8C890E92F5AAAF300B25B18 /* Poppins-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Regular.ttf"; sourceTree = "<group>"; };
+		F8C890EA2F5AAAF300B25B18 /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
+		F8C890EB2F5AAAF300B25B18 /* Poppins-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		F8C890EC2F5AAAF300B25B18 /* Poppins-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Thin.ttf"; sourceTree = "<group>"; };
+		F8C890ED2F5AAAF300B25B18 /* Poppins-ThinItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ThinItalic.ttf"; sourceTree = "<group>"; };
+		F8C890F82F5AAAF300B25B18 /* LoggedInUserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggedInUserModel.swift; sourceTree = "<group>"; };
+		F8C890F92F5AAAF300B25B18 /* MovieDetailModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailModel.swift; sourceTree = "<group>"; };
+		F8C890FA2F5AAAF300B25B18 /* MovieModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieModel.swift; sourceTree = "<group>"; };
+		F8C890FB2F5AAAF300B25B18 /* MovieSearchModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieSearchModel.swift; sourceTree = "<group>"; };
+		F8C890FC2F5AAAF300B25B18 /* Result.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Result.swift; sourceTree = "<group>"; };
+		F8C890FE2F5AAAF300B25B18 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		F8C890FF2F5AAAF300B25B18 /* MovieDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailViewController.swift; sourceTree = "<group>"; };
+		F8C891002F5AAAF300B25B18 /* OnBoardingScreen2ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnBoardingScreen2ViewController.swift; sourceTree = "<group>"; };
+		F8C891012F5AAAF300B25B18 /* OnBoardingSplashScreen1ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnBoardingSplashScreen1ViewController.swift; sourceTree = "<group>"; };
+		F8C891022F5AAAF300B25B18 /* SearchMovieViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchMovieViewController.swift; sourceTree = "<group>"; };
+		F8C891032F5AAAF300B25B18 /* SignInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInViewController.swift; sourceTree = "<group>"; };
+		F8C891042F5AAAF300B25B18 /* SignUpSuccessfulViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpSuccessfulViewController.swift; sourceTree = "<group>"; };
+		F8C891052F5AAAF300B25B18 /* SignUpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewController.swift; sourceTree = "<group>"; };
+		F8C891062F5AAAF300B25B18 /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+		F8C891082F5AAAF300B25B18 /* MovieDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailViewModel.swift; sourceTree = "<group>"; };
+		F8C891092F5AAAF300B25B18 /* MovieViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieViewModel.swift; sourceTree = "<group>"; };
+		F8C8910A2F5AAAF300B25B18 /* OnBoardingScreen1ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnBoardingScreen1ViewModel.swift; sourceTree = "<group>"; };
+		F8C8910B2F5AAAF300B25B18 /* OnBoardingScreen2ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnBoardingScreen2ViewModel.swift; sourceTree = "<group>"; };
+		F8C8910C2F5AAAF300B25B18 /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		F8C8910D2F5AAAF300B25B18 /* SignInViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInViewModel.swift; sourceTree = "<group>"; };
+		F8C8910E2F5AAAF300B25B18 /* SignUpSuccessfulViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpSuccessfulViewModel.swift; sourceTree = "<group>"; };
+		F8C8910F2F5AAAF300B25B18 /* SignUpViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewModel.swift; sourceTree = "<group>"; };
+		F8C891102F5AAAF300B25B18 /* UserViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserViewModel.swift; sourceTree = "<group>"; };
+		F8C891122F5AAAF300B25B18 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F8C891132F5AAAF300B25B18 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F8C891142F5AAAF300B25B18 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F8C891152F5AAAF300B25B18 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F8C891172F5AAAF300B25B18 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		F8C891192F5AAAF300B25B18 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		F8C8911B2F5AAAF300B25B18 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		F8C8911D2F5AAAF300B25B18 /* UserCoreData.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = UserCoreData.xcdatamodel; sourceTree = "<group>"; };
+		F8C891642F5AAF5C00B25B18 /* CoreUtilities */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = CoreUtilities; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F8ADEC662F409066005338A8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8C891672F5AB46000B25B18 /* CoreUtilities in Frameworks */,
+				F8BF3D152F59C9BD00CDEFC8 /* KeychainAccess in Frameworks */,
+				F8ADEF7A2F4D9B0B005338A8 /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F8ADEC602F409066005338A8 = {
+			isa = PBXGroup;
+			children = (
+				F8C891642F5AAF5C00B25B18 /* CoreUtilities */,
+				F8C8911C2F5AAAF300B25B18 /* SampleMovieAppModularization */,
+				F8ADEF0D2F4840F6005338A8 /* User+CoreDataClass.swift */,
+				F8ADEF0E2F4840F6005338A8 /* User+CoreDataProperties.swift */,
+				F8C891652F5AB46000B25B18 /* Frameworks */,
+				F8ADEC6A2F409066005338A8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F8ADEC6A2F409066005338A8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F8ADEC692F409066005338A8 /* SampleMovieAppModularization.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F8C890CE2F5AAAF300B25B18 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890CC2F5AAAF300B25B18 /* MovieCellCollectionViewCell.swift */,
+				F8C890CD2F5AAAF300B25B18 /* MovieHomeScreenCellCollectionViewCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		F8C890D22F5AAAF300B25B18 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890CF2F5AAAF300B25B18 /* Coordinator.swift */,
+				F8C890D02F5AAAF300B25B18 /* CoordinatorBoard.swift */,
+				F8C890D12F5AAAF300B25B18 /* MainCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		F8C890D62F5AAAF300B25B18 /* Button */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890D32F5AAAF300B25B18 /* CustomButton.swift */,
+				F8C890D42F5AAAF300B25B18 /* CustomButton.xib */,
+				F8C890D52F5AAAF300B25B18 /* CustomButtonViewModel.swift */,
+			);
+			path = Button;
+			sourceTree = "<group>";
+		};
+		F8C890DA2F5AAAF300B25B18 /* PopUp */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890D72F5AAAF300B25B18 /* PopUpView.swift */,
+				F8C890D82F5AAAF300B25B18 /* PopUpView.xib */,
+				F8C890D92F5AAAF300B25B18 /* PopUpViewModel.swift */,
+			);
+			path = PopUp;
+			sourceTree = "<group>";
+		};
+		F8C890DB2F5AAAF300B25B18 /* CustomViews */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890D62F5AAAF300B25B18 /* Button */,
+				F8C890DA2F5AAAF300B25B18 /* PopUp */,
+			);
+			path = CustomViews;
+			sourceTree = "<group>";
+		};
+		F8C890EE2F5AAAF300B25B18 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890DC2F5AAAF300B25B18 /* Poppins-Black.ttf */,
+				F8C890DD2F5AAAF300B25B18 /* Poppins-BlackItalic.ttf */,
+				F8C890DE2F5AAAF300B25B18 /* Poppins-Bold.ttf */,
+				F8C890DF2F5AAAF300B25B18 /* Poppins-BoldItalic.ttf */,
+				F8C890E02F5AAAF300B25B18 /* Poppins-ExtraBold.ttf */,
+				F8C890E12F5AAAF300B25B18 /* Poppins-ExtraBoldItalic.ttf */,
+				F8C890E22F5AAAF300B25B18 /* Poppins-ExtraLight.ttf */,
+				F8C890E32F5AAAF300B25B18 /* Poppins-ExtraLightItalic.ttf */,
+				F8C890E42F5AAAF300B25B18 /* Poppins-Italic.ttf */,
+				F8C890E52F5AAAF300B25B18 /* Poppins-Light.ttf */,
+				F8C890E62F5AAAF300B25B18 /* Poppins-LightItalic.ttf */,
+				F8C890E72F5AAAF300B25B18 /* Poppins-Medium.ttf */,
+				F8C890E82F5AAAF300B25B18 /* Poppins-MediumItalic.ttf */,
+				F8C890E92F5AAAF300B25B18 /* Poppins-Regular.ttf */,
+				F8C890EA2F5AAAF300B25B18 /* Poppins-SemiBold.ttf */,
+				F8C890EB2F5AAAF300B25B18 /* Poppins-SemiBoldItalic.ttf */,
+				F8C890EC2F5AAAF300B25B18 /* Poppins-Thin.ttf */,
+				F8C890ED2F5AAAF300B25B18 /* Poppins-ThinItalic.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		F8C890FD2F5AAAF300B25B18 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890F82F5AAAF300B25B18 /* LoggedInUserModel.swift */,
+				F8C890F92F5AAAF300B25B18 /* MovieDetailModel.swift */,
+				F8C890FA2F5AAAF300B25B18 /* MovieModel.swift */,
+				F8C890FB2F5AAAF300B25B18 /* MovieSearchModel.swift */,
+				F8C890FC2F5AAAF300B25B18 /* Result.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		F8C891072F5AAAF300B25B18 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890FE2F5AAAF300B25B18 /* HomeViewController.swift */,
+				F8C890FF2F5AAAF300B25B18 /* MovieDetailViewController.swift */,
+				F8C891002F5AAAF300B25B18 /* OnBoardingScreen2ViewController.swift */,
+				F8C891012F5AAAF300B25B18 /* OnBoardingSplashScreen1ViewController.swift */,
+				F8C891022F5AAAF300B25B18 /* SearchMovieViewController.swift */,
+				F8C891032F5AAAF300B25B18 /* SignInViewController.swift */,
+				F8C891042F5AAAF300B25B18 /* SignUpSuccessfulViewController.swift */,
+				F8C891052F5AAAF300B25B18 /* SignUpViewController.swift */,
+				F8C891062F5AAAF300B25B18 /* SplashViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		F8C891112F5AAAF300B25B18 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				F8C891082F5AAAF300B25B18 /* MovieDetailViewModel.swift */,
+				F8C891092F5AAAF300B25B18 /* MovieViewModel.swift */,
+				F8C8910A2F5AAAF300B25B18 /* OnBoardingScreen1ViewModel.swift */,
+				F8C8910B2F5AAAF300B25B18 /* OnBoardingScreen2ViewModel.swift */,
+				F8C8910C2F5AAAF300B25B18 /* SearchViewModel.swift */,
+				F8C8910D2F5AAAF300B25B18 /* SignInViewModel.swift */,
+				F8C8910E2F5AAAF300B25B18 /* SignUpSuccessfulViewModel.swift */,
+				F8C8910F2F5AAAF300B25B18 /* SignUpViewModel.swift */,
+				F8C891102F5AAAF300B25B18 /* UserViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		F8C8911C2F5AAAF300B25B18 /* SampleMovieAppModularization */ = {
+			isa = PBXGroup;
+			children = (
+				F8C890CE2F5AAAF300B25B18 /* Cells */,
+				F8C890D22F5AAAF300B25B18 /* Coordinator */,
+				F8C890DB2F5AAAF300B25B18 /* CustomViews */,
+				F8C890EE2F5AAAF300B25B18 /* Fonts */,
+				F8C890FD2F5AAAF300B25B18 /* Model */,
+				F8C891072F5AAAF300B25B18 /* ViewControllers */,
+				F8C891112F5AAAF300B25B18 /* ViewModel */,
+				F8C891122F5AAAF300B25B18 /* AppDelegate.swift */,
+				F8C891132F5AAAF300B25B18 /* Assets.xcassets */,
+				F8C891142F5AAAF300B25B18 /* Info.plist */,
+				F8C891162F5AAAF300B25B18 /* LaunchScreen.storyboard */,
+				F8C891182F5AAAF300B25B18 /* Main.storyboard */,
+				F8C891192F5AAAF300B25B18 /* SceneDelegate.swift */,
+				F8C8911A2F5AAAF300B25B18 /* UserCoreData.xcdatamodeld */,
+				F8C8911B2F5AAAF300B25B18 /* ViewController.swift */,
+			);
+			path = SampleMovieAppModularization;
+			sourceTree = "<group>";
+		};
+		F8C891652F5AB46000B25B18 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F8ADEC682F409066005338A8 /* SampleMovieAppModularization */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F8ADEC7C2F409068005338A8 /* Build configuration list for PBXNativeTarget "SampleMovieAppModularization" */;
+			buildPhases = (
+				F8ADEC652F409066005338A8 /* Sources */,
+				F8ADEC662F409066005338A8 /* Frameworks */,
+				F8ADEC672F409066005338A8 /* Resources */,
+				F8ADEFEE2F4DA0E8005338A8 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SampleMovieAppModularization;
+			packageProductDependencies = (
+				F8ADEF792F4D9B0B005338A8 /* Alamofire */,
+				F8BF3D142F59C9BD00CDEFC8 /* KeychainAccess */,
+				F8C891662F5AB46000B25B18 /* CoreUtilities */,
+			);
+			productName = SampleMovieApp;
+			productReference = F8ADEC692F409066005338A8 /* SampleMovieAppModularization.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F8ADEC612F409066005338A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					F8ADEC682F409066005338A8 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = F8ADEC642F409066005338A8 /* Build configuration list for PBXProject "SampleMovieAppModularization" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F8ADEC602F409066005338A8;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F8ADEF752F4D9340005338A8 /* XCRemoteSwiftPackageReference "swift-algorithms" */,
+				F8ADEF782F4D9B0B005338A8 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				F8BF3D132F59C9BD00CDEFC8 /* XCRemoteSwiftPackageReference "KeychainAccess" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F8ADEC6A2F409066005338A8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F8ADEC682F409066005338A8 /* SampleMovieAppModularization */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F8ADEC672F409066005338A8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8C8911E2F5AAAF300B25B18 /* Poppins-BoldItalic.ttf in Resources */,
+				F8C8911F2F5AAAF300B25B18 /* Poppins-SemiBoldItalic.ttf in Resources */,
+				F8C891202F5AAAF300B25B18 /* Poppins-ThinItalic.ttf in Resources */,
+				F8C891212F5AAAF300B25B18 /* CustomButton.xib in Resources */,
+				F8C891222F5AAAF300B25B18 /* Info.plist in Resources */,
+				F8C891232F5AAAF300B25B18 /* Poppins-ExtraBoldItalic.ttf in Resources */,
+				F8C891242F5AAAF300B25B18 /* Main.storyboard in Resources */,
+				F8C891252F5AAAF300B25B18 /* Poppins-Light.ttf in Resources */,
+				F8C891262F5AAAF300B25B18 /* Poppins-Thin.ttf in Resources */,
+				F8C891272F5AAAF300B25B18 /* Poppins-MediumItalic.ttf in Resources */,
+				F8C891282F5AAAF300B25B18 /* Poppins-ExtraLight.ttf in Resources */,
+				F8C891292F5AAAF300B25B18 /* Poppins-Italic.ttf in Resources */,
+				F8C8912A2F5AAAF300B25B18 /* Poppins-ExtraLightItalic.ttf in Resources */,
+				F8C8912B2F5AAAF300B25B18 /* PopUpView.xib in Resources */,
+				F8C8912C2F5AAAF300B25B18 /* Poppins-LightItalic.ttf in Resources */,
+				F8C8912D2F5AAAF300B25B18 /* Poppins-ExtraBold.ttf in Resources */,
+				F8C8912E2F5AAAF300B25B18 /* Poppins-BlackItalic.ttf in Resources */,
+				F8C8912F2F5AAAF300B25B18 /* Poppins-Black.ttf in Resources */,
+				F8C891302F5AAAF300B25B18 /* Poppins-Bold.ttf in Resources */,
+				F8C891312F5AAAF300B25B18 /* Assets.xcassets in Resources */,
+				F8C891322F5AAAF300B25B18 /* Poppins-Medium.ttf in Resources */,
+				F8C891332F5AAAF300B25B18 /* Poppins-SemiBold.ttf in Resources */,
+				F8C891342F5AAAF300B25B18 /* Poppins-Regular.ttf in Resources */,
+				F8C891352F5AAAF300B25B18 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F8ADEC652F409066005338A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8C891362F5AAAF300B25B18 /* SignUpViewController.swift in Sources */,
+				F8C891372F5AAAF300B25B18 /* ViewController.swift in Sources */,
+				F8C891392F5AAAF300B25B18 /* SignInViewController.swift in Sources */,
+				F8C8913A2F5AAAF300B25B18 /* OnBoardingScreen2ViewController.swift in Sources */,
+				F8C8913B2F5AAAF300B25B18 /* MovieViewModel.swift in Sources */,
+				F8C8913C2F5AAAF300B25B18 /* PopUpViewModel.swift in Sources */,
+				F8C8913E2F5AAAF300B25B18 /* AppDelegate.swift in Sources */,
+				F8C8913F2F5AAAF300B25B18 /* CoordinatorBoard.swift in Sources */,
+				F8C891402F5AAAF300B25B18 /* LoggedInUserModel.swift in Sources */,
+				F8C891412F5AAAF300B25B18 /* MovieCellCollectionViewCell.swift in Sources */,
+				F8C891432F5AAAF300B25B18 /* Result.swift in Sources */,
+				F8C891442F5AAAF300B25B18 /* OnBoardingSplashScreen1ViewController.swift in Sources */,
+				F8C891462F5AAAF300B25B18 /* SceneDelegate.swift in Sources */,
+				F8C891472F5AAAF300B25B18 /* CustomButton.swift in Sources */,
+				F8C891482F5AAAF300B25B18 /* SplashViewController.swift in Sources */,
+				F8C891492F5AAAF300B25B18 /* MovieDetailViewModel.swift in Sources */,
+				F8C8914A2F5AAAF300B25B18 /* CustomButtonViewModel.swift in Sources */,
+				F8C8914B2F5AAAF300B25B18 /* UserCoreData.xcdatamodeld in Sources */,
+				F8C8914C2F5AAAF300B25B18 /* HomeViewController.swift in Sources */,
+				F8C8914E2F5AAAF300B25B18 /* Coordinator.swift in Sources */,
+				F8C8914F2F5AAAF300B25B18 /* OnBoardingScreen1ViewModel.swift in Sources */,
+				F8C891502F5AAAF300B25B18 /* MovieModel.swift in Sources */,
+				F8C891512F5AAAF300B25B18 /* SignUpSuccessfulViewModel.swift in Sources */,
+				F8C891522F5AAAF300B25B18 /* OnBoardingScreen2ViewModel.swift in Sources */,
+				F8C891532F5AAAF300B25B18 /* SignInViewModel.swift in Sources */,
+				F8C891542F5AAAF300B25B18 /* MovieSearchModel.swift in Sources */,
+				F8C891552F5AAAF300B25B18 /* MovieDetailModel.swift in Sources */,
+				F8C891582F5AAAF300B25B18 /* SignUpViewModel.swift in Sources */,
+				F8C891592F5AAAF300B25B18 /* MainCoordinator.swift in Sources */,
+				F8C8915A2F5AAAF300B25B18 /* UserViewModel.swift in Sources */,
+				F8C8915B2F5AAAF300B25B18 /* SearchViewModel.swift in Sources */,
+				F8C8915C2F5AAAF300B25B18 /* MovieDetailViewController.swift in Sources */,
+				F8C8915D2F5AAAF300B25B18 /* PopUpView.swift in Sources */,
+				F8C8915E2F5AAAF300B25B18 /* SignUpSuccessfulViewController.swift in Sources */,
+				F8C8915F2F5AAAF300B25B18 /* SearchMovieViewController.swift in Sources */,
+				F8C891612F5AAAF300B25B18 /* MovieHomeScreenCellCollectionViewCell.swift in Sources */,
+				F8ADEF0F2F4840F6005338A8 /* User+CoreDataProperties.swift in Sources */,
+				F8ADEF102F4840F6005338A8 /* User+CoreDataClass.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		F8C891162F5AAAF300B25B18 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F8C891152F5AAAF300B25B18 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		F8C891182F5AAAF300B25B18 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F8C891172F5AAAF300B25B18 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F8ADEC7D2F409068005338A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SampleMovieApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.farheen.SampleMovieApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F8ADEC7E2F409068005338A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SampleMovieApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.farheen.SampleMovieApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F8ADEC7F2F409068005338A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F8ADEC802F409068005338A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F8ADEC642F409066005338A8 /* Build configuration list for PBXProject "SampleMovieAppModularization" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8ADEC7F2F409068005338A8 /* Debug */,
+				F8ADEC802F409068005338A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F8ADEC7C2F409068005338A8 /* Build configuration list for PBXNativeTarget "SampleMovieAppModularization" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8ADEC7D2F409068005338A8 /* Debug */,
+				F8ADEC7E2F409068005338A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F8ADEF752F4D9340005338A8 /* XCRemoteSwiftPackageReference "swift-algorithms" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-algorithms.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.1;
+			};
+		};
+		F8ADEF782F4D9B0B005338A8 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.11.1;
+			};
+		};
+		F8BF3D132F59C9BD00CDEFC8 /* XCRemoteSwiftPackageReference "KeychainAccess" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kishikawakatsumi/KeychainAccess";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F8ADEF792F4D9B0B005338A8 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F8ADEF782F4D9B0B005338A8 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		F8BF3D142F59C9BD00CDEFC8 /* KeychainAccess */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F8BF3D132F59C9BD00CDEFC8 /* XCRemoteSwiftPackageReference "KeychainAccess" */;
+			productName = KeychainAccess;
+		};
+		F8C891662F5AB46000B25B18 /* CoreUtilities */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreUtilities;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		F8C8911A2F5AAAF300B25B18 /* UserCoreData.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				F8C8911D2F5AAAF300B25B18 /* UserCoreData.xcdatamodel */,
+			);
+			currentVersion = F8C8911D2F5AAAF300B25B18 /* UserCoreData.xcdatamodel */;
+			path = UserCoreData.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = F8ADEC612F409066005338A8 /* Project object */;
+}
