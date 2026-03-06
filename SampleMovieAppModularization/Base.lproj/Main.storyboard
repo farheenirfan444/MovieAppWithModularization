@@ -27,7 +27,7 @@
         <!--Splash View Controller-->
         <scene sceneID="qTj-6A-j6G">
             <objects>
-                <viewController storyboardIdentifier="SplashViewController" id="2l6-B3-VCT" customClass="SplashViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="SplashViewController" id="2l6-B3-VCT" customClass="SplashViewController" customModule="SampleMovieAppModularization" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="hAz-Xf-PH6">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -64,7 +64,7 @@
         <!--IsSuccessfulSignUp-->
         <scene sceneID="f0M-0Q-NSo">
             <objects>
-                <viewController storyboardIdentifier="SignUpSuccessfulViewController" title="IsSuccessfulSignUp" id="oax-hd-Dbh" customClass="SignUpSuccessfulViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="SignUpSuccessfulViewController" title="IsSuccessfulSignUp" id="oax-hd-Dbh" customClass="SignUpSuccessfulViewController" customModule="SampleMovieAppModularization" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="37B-m0-PrT">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -116,7 +116,7 @@
                                     </textField>
                                 </subviews>
                             </stackView>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0I8-sq-3Ug" customClass="CustomButton" customModule="SampleMovieApp" customModuleProvider="target">
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0I8-sq-3Ug" customClass="CustomButton" customModule="SampleMovieAppModularization" customModuleProvider="target">
                                 <rect key="frame" x="27" y="852" width="376" height="50"/>
                                 <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <constraints>
@@ -149,7 +149,7 @@
         <!--Movie Detail View Controller-->
         <scene sceneID="Bif-nq-P56">
             <objects>
-                <viewController storyboardIdentifier="MovieDetailViewController" id="0gn-wA-4ly" customClass="MovieDetailViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="MovieDetailViewController" id="0gn-wA-4ly" customClass="MovieDetailViewController" customModule="MovieDetail" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="0f6-fb-ZGW">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -417,7 +417,7 @@
         <!--HomeScreen-->
         <scene sceneID="OnF-V5-EOE">
             <objects>
-                <viewController storyboardIdentifier="HomeViewController" title="HomeScreen" id="nJg-an-8zK" customClass="HomeViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="HomeViewController" title="HomeScreen" id="nJg-an-8zK" customClass="HomeViewController" customModule="SampleMovieAppModularization" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="NQ2-7e-JJP">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -567,7 +567,7 @@
                                     <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
                                 </collectionViewFlowLayout>
                                 <cells>
-                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="x9o-Kv-I9f" customClass="MovieHomeScreenCellCollectionViewCell" customModule="SampleMovieApp" customModuleProvider="target">
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="x9o-Kv-I9f" customClass="MovieHomeScreenCellCollectionViewCell" customModule="SampleMovieAppModularization" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="1" width="144" height="198"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                         <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="X1z-61-yvG">
@@ -734,7 +734,7 @@
         <!--Search Movie View Controller-->
         <scene sceneID="OWL-xE-fg2">
             <objects>
-                <viewController storyboardIdentifier="SearchMovieViewController" id="1vO-Oa-eA7" customClass="SearchMovieViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="SearchMovieViewController" id="1vO-Oa-eA7" customClass="SearchMovieViewController" customModule="SampleMovieAppModularization" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="khP-UN-Zhd">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -753,7 +753,7 @@
                                     <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
                                 </collectionViewFlowLayout>
                                 <cells>
-                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="xLq-ew-xHs" customClass="MovieHomeScreenCellCollectionViewCell" customModule="SampleMovieApp" customModuleProvider="target">
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="xLq-ew-xHs" customClass="MovieHomeScreenCellCollectionViewCell" customModule="SampleMovieAppModularization" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="1" width="144" height="198"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                         <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="Zjd-Tv-Kso">
@@ -857,7 +857,7 @@
         <!--On Boarding Screen1 View Controller-->
         <scene sceneID="ZXh-DY-Hnr">
             <objects>
-                <viewController storyboardIdentifier="OnBoardingScreen1ViewController" id="6pl-Ny-XHu" customClass="OnBoardingScreen1ViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="OnBoardingScreen1ViewController" id="6pl-Ny-XHu" customClass="OnBoardingScreen1ViewController" customModule="SampleMovieAppModularization" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="6PP-Yf-fQF">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -885,7 +885,7 @@
                                     <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
                                 </collectionViewFlowLayout>
                                 <cells>
-                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" restorationIdentifier="MovieCell" reuseIdentifier="MovieCell" id="Dc7-Q8-bV6" customClass="MovieCellCollectionViewCell" customModule="SampleMovieApp" customModuleProvider="target">
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" restorationIdentifier="MovieCell" reuseIdentifier="MovieCell" id="Dc7-Q8-bV6" customClass="MovieCellCollectionViewCell" customModule="SampleMovieAppModularization" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="0.0" width="134" height="182"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                         <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="1AG-c5-ZVl">
@@ -928,7 +928,7 @@
                                     <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
                                 </collectionViewFlowLayout>
                                 <cells>
-                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="7Nx-cd-5qi" customClass="MovieCellCollectionViewCell" customModule="SampleMovieApp" customModuleProvider="target">
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="7Nx-cd-5qi" customClass="MovieCellCollectionViewCell" customModule="SampleMovieAppModularization" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="0.0" width="134" height="182"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                         <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="N2W-97-he1">
@@ -1013,7 +1013,7 @@
         <!--OnBoardingScreen2-->
         <scene sceneID="V2W-Gs-qGK">
             <objects>
-                <viewController storyboardIdentifier="OnBoardingScreen2ViewController" title="OnBoardingScreen2" id="fYy-Rd-06K" customClass="OnBoardingScreen2ViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="OnBoardingScreen2ViewController" title="OnBoardingScreen2" id="fYy-Rd-06K" customClass="OnBoardingScreen2ViewController" customModule="SampleMovieAppModularization" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8yi-Le-VN6">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -1225,7 +1225,7 @@
                                 <rect key="frame" x="168" y="852" width="94" height="4"/>
                                 <color key="progressTintColor" red="0.84705877299999999" green="0.2588235438" blue="0.270588249" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                             </progressView>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jLc-0L-Ln2" customClass="CustomButton" customModule="SampleMovieApp" customModuleProvider="target">
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jLc-0L-Ln2" customClass="CustomButton" customModule="SampleMovieAppModularization" customModuleProvider="target">
                                 <rect key="frame" x="20" y="742" width="390" height="50"/>
                                 <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <constraints>
@@ -1297,7 +1297,7 @@ your favorite genre</string>
         <!--Sign In View Controller-->
         <scene sceneID="gdN-vR-WR2">
             <objects>
-                <viewController storyboardIdentifier="SignInViewController" id="J4f-uG-D3k" customClass="SignInViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="SignInViewController" id="J4f-uG-D3k" customClass="SignInViewController" customModule="SampleMovieAppModularization" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="ewl-M6-1ow">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -1402,7 +1402,7 @@ your favorite genre</string>
                                     <action selector="signUpButtonTapped:" destination="J4f-uG-D3k" eventType="touchUpInside" id="UDe-cq-nDk"/>
                                 </connections>
                             </button>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="80u-gr-sPT" customClass="CustomButton" customModule="SampleMovieApp" customModuleProvider="target">
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="80u-gr-sPT" customClass="CustomButton" customModule="SampleMovieAppModularization" customModuleProvider="target">
                                 <rect key="frame" x="20" y="502" width="390" height="50"/>
                                 <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <constraints>
@@ -1481,7 +1481,7 @@ your favorite genre</string>
         <!--Sign Up View Controller-->
         <scene sceneID="O5S-dH-vRF">
             <objects>
-                <viewController storyboardIdentifier="SignUpViewController" id="VDC-aT-flE" customClass="SignUpViewController" customModule="SampleMovieApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="SignUpViewController" id="VDC-aT-flE" customClass="SignUpViewController" customModule="SampleMovieAppModularization" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="3y4-Nv-00S">
                         <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -1562,7 +1562,7 @@ your favorite genre</string>
                                 <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="GhB-z3-Pg7" customClass="CustomButton" customModule="SampleMovieApp" customModuleProvider="target">
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="GhB-z3-Pg7" customClass="CustomButton" customModule="SampleMovieAppModularization" customModuleProvider="target">
                                 <rect key="frame" x="20" y="523" width="390" height="50"/>
                                 <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <constraints>

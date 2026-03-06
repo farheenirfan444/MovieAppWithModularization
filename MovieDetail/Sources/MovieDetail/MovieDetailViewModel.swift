@@ -7,6 +7,7 @@
 
 import Foundation
 import Alamofire
+import Models
 
 final class MovieDetailViewModel {
     private let apiKey = "9b171df651373fbef57d316b5b943cdf"
